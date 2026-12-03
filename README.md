@@ -26,13 +26,13 @@ Total: **19,360** lines of code across **216** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.3 / 10**
+Overall score: **7.5 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (0/10) — branch protection not enabled on development/release branches
 
 ## Source
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,076 · **Forks**: 345 · **Open issues**: 563 · **Contributors**: 197
+- **Stars**: 9,078 · **Forks**: 345 · **Open issues**: 563 · **Contributors**: 197
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 23 | 19 | 5 | 12 | 26 |
-| last60d | 2026-10-02 | 6 | 50 | 30 | 13 | 22 | 41 |
-| 90d | 2026-09-02 | 9 | 72 | 32 | 17 | 24 | 69 |
-| last180d | 2026-06-04 | 12 | 123 | 37 | 35 | 29 | 93 |
-| 360d | 2025-12-06 | 30 | 264 | 38 | 72 | 49 | 202 |
-| last720d | 2024-12-11 | 83 | 467 | 39 | 145 | 67 | 457 |
+| 30d | 2026-11-03 | 2 | 21 | 17 | 5 | 12 | 26 |
+| last60d | 2026-10-04 | 6 | 47 | 29 | 13 | 22 | 41 |
+| 90d | 2026-09-04 | 9 | 72 | 32 | 15 | 24 | 69 |
+| last180d | 2026-06-06 | 12 | 123 | 37 | 35 | 29 | 93 |
+| 360d | 2025-12-08 | 30 | 262 | 38 | 72 | 49 | 202 |
+| last720d | 2024-12-13 | 81 | 466 | 39 | 144 | 67 | 453 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for lefthook lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:11:23Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:28:22Z._

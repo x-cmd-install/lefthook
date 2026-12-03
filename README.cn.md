@@ -26,13 +26,13 @@ x install lefthook
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.3 / 10**
+总评分: **7.5 / 10**
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (0/10) — branch protection not enabled on development/release branches
 
 ## 源代码
 
@@ -48,7 +48,7 @@ x install lefthook
 
 ## 流行度
 
-- **Star**: 9,076 · **Fork**: 345 · **开放 issue**: 563 · **贡献者**: 197
+- **Star**: 9,078 · **Fork**: 345 · **开放 issue**: 563 · **贡献者**: 197
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install lefthook
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 23 | 19 | 5 | 12 | 26 |
-| last60d | 2026-10-02 | 6 | 50 | 30 | 13 | 22 | 41 |
-| 90d | 2026-09-02 | 9 | 72 | 32 | 17 | 24 | 69 |
-| last180d | 2026-06-04 | 12 | 123 | 37 | 35 | 29 | 93 |
-| 360d | 2025-12-06 | 30 | 264 | 38 | 72 | 49 | 202 |
-| last720d | 2024-12-11 | 83 | 467 | 39 | 145 | 67 | 457 |
+| 30d | 2026-11-03 | 2 | 21 | 17 | 5 | 12 | 26 |
+| last60d | 2026-10-04 | 6 | 47 | 29 | 13 | 22 | 41 |
+| 90d | 2026-09-04 | 9 | 72 | 32 | 15 | 24 | 69 |
+| last180d | 2026-06-06 | 12 | 123 | 37 | 35 | 29 | 93 |
+| 360d | 2025-12-08 | 30 | 262 | 38 | 72 | 49 | 202 |
+| last720d | 2024-12-13 | 81 | 466 | 39 | 144 | 67 | 453 |
 
 ## Release 资产
 
@@ -110,4 +110,4 @@ lefthook 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T19:11:24Z._
+_数据快照: `data/card/261203.yml` · 2026-12-03T00:28:23Z._
