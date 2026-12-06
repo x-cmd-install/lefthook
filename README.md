@@ -14,11 +14,11 @@ x install lefthook
 
 ## Code insight
 
-Total: **19,490** lines of code across **217** files in the top 5 languages.
+Total: **19,583** lines of code across **217** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 15,962 | 1,084 | 2,427 | 180 |
+| Go | 16,055 | 1,084 | 2,436 | 180 |
 | Json | 2,038 | 0 | 1 | 17 |
 | JavaScript | 798 | 17 | 23 | 8 |
 | Sh | 332 | 16 | 98 | 8 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,083 · **Forks**: 345 · **Open issues**: 563 · **Contributors**: 199
+- **Stars**: 9,083 · **Forks**: 346 · **Open issues**: 563 · **Contributors**: 199
 
 ## Totals (cumulative)
 
-- **Releases**: 232 · **Merged PRs**: 881 · **Open PRs**: 37 · **Closed issues**: 483 · **Open issues**: 80 · **Commits**: 1314
+- **Releases**: 232 · **Merged PRs**: 882 · **Open PRs**: 39 · **Closed issues**: 483 · **Open issues**: 80 · **Commits**: 1315
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 4 | 26 | 13 | 8 | 9 | 35 |
-| last60d | 2026-10-06 | 7 | 48 | 23 | 14 | 19 | 50 |
-| 90d | 2026-09-06 | 11 | 78 | 30 | 18 | 21 | 78 |
-| last180d | 2026-06-08 | 14 | 127 | 35 | 38 | 26 | 102 |
-| 360d | 2025-12-10 | 31 | 266 | 36 | 75 | 46 | 211 |
-| last720d | 2024-12-15 | 83 | 472 | 37 | 147 | 64 | 462 |
+| 30d | 2026-11-06 | 4 | 27 | 14 | 8 | 9 | 30 |
+| last60d | 2026-10-07 | 7 | 47 | 25 | 14 | 19 | 38 |
+| 90d | 2026-09-07 | 11 | 74 | 32 | 18 | 21 | 76 |
+| last180d | 2026-06-09 | 14 | 128 | 37 | 38 | 26 | 103 |
+| 360d | 2025-12-11 | 31 | 267 | 38 | 74 | 46 | 199 |
+| last720d | 2024-12-16 | 83 | 473 | 39 | 146 | 64 | 463 |
 
 ## Release assets
 
@@ -101,17 +101,6 @@ Lowest-scoring checks:
 | [lefthook_2.3.1_Windows_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.1/lefthook_2.3.1_Windows_x86_64.gz) | 5.8 MiB | `native/win/x64` |
 | [lefthook_checksums.txt](https://github.com/evilmartians/lefthook/releases/download/v2.3.1/lefthook_checksums.txt) | 2.8 KiB | `other` |
 
-## Distribution status
-
-Reported by **25** distros on [repology.org](https://repology.org/project/lefthook). **4** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.3.1` | ✅ latest |
-| Nix unstable | `2.2.3` | ⚠️ outdated |
-| Alpine edge | `2.2.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.2.4` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for lefthook lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lefthook` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -121,4 +110,4 @@ Install metadata for lefthook lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:04:35Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:04:14Z._
