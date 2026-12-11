@@ -14,11 +14,11 @@ x install lefthook
 
 ## Code insight
 
-Total: **19,928** lines of code across **220** files in the top 5 languages.
+Total: **19,933** lines of code across **220** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 16,400 | 1,104 | 2,462 | 183 |
+| Go | 16,405 | 1,104 | 2,462 | 183 |
 | Json | 2,038 | 0 | 1 | 17 |
 | JavaScript | 798 | 17 | 23 | 8 |
 | Sh | 332 | 16 | 98 | 8 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.3.2` (2026-12-07)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-11
 - **Assets in release**: 31
 
 ## Popularity
 
-- **Stars**: 9,101 · **Forks**: 346 · **Open issues**: 564 · **Contributors**: 201
+- **Stars**: 9,102 · **Forks**: 347 · **Open issues**: 564 · **Contributors**: 202
 
 ## Totals (cumulative)
 
-- **Releases**: 233 · **Merged PRs**: 896 · **Open PRs**: 36 · **Closed issues**: 485 · **Open issues**: 79 · **Commits**: 1331
+- **Releases**: 233 · **Merged PRs**: 898 · **Open PRs**: 36 · **Closed issues**: 485 · **Open issues**: 79 · **Commits**: 1333
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 5 | 39 | 11 | 9 | 9 | 46 |
-| last60d | 2026-10-11 | 6 | 60 | 21 | 14 | 15 | 54 |
-| 90d | 2026-09-11 | 12 | 87 | 29 | 20 | 20 | 92 |
-| last180d | 2026-06-13 | 15 | 141 | 34 | 40 | 25 | 119 |
-| 360d | 2025-12-15 | 30 | 268 | 35 | 76 | 44 | 215 |
-| last720d | 2024-12-20 | 82 | 480 | 36 | 146 | 63 | 467 |
+| 30d | 2026-11-11 | 5 | 41 | 11 | 9 | 9 | 48 |
+| last60d | 2026-10-12 | 6 | 56 | 21 | 14 | 15 | 56 |
+| 90d | 2026-09-12 | 12 | 89 | 29 | 20 | 20 | 94 |
+| last180d | 2026-06-14 | 15 | 143 | 34 | 40 | 25 | 121 |
+| 360d | 2025-12-16 | 29 | 270 | 35 | 75 | 44 | 217 |
+| last720d | 2024-12-21 | 82 | 479 | 36 | 146 | 63 | 467 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for lefthook lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:15:56Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:46:12Z._
