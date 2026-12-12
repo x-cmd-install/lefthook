@@ -48,7 +48,7 @@ x install lefthook
 
 ## 流行度
 
-- **Star**: 9,102 · **Fork**: 347 · **开放 issue**: 564 · **贡献者**: 202
+- **Star**: 9,104 · **Fork**: 347 · **开放 issue**: 564 · **贡献者**: 202
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install lefthook
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 5 | 41 | 11 | 9 | 9 | 48 |
-| last60d | 2026-10-12 | 6 | 56 | 21 | 14 | 15 | 56 |
-| 90d | 2026-09-12 | 12 | 89 | 29 | 20 | 20 | 94 |
-| last180d | 2026-06-14 | 15 | 143 | 34 | 40 | 25 | 121 |
-| 360d | 2025-12-16 | 29 | 270 | 35 | 75 | 44 | 217 |
-| last720d | 2024-12-21 | 82 | 479 | 36 | 146 | 63 | 467 |
+| 30d | 2026-11-12 | 5 | 40 | 11 | 9 | 9 | 48 |
+| last60d | 2026-10-13 | 6 | 53 | 21 | 14 | 15 | 56 |
+| 90d | 2026-09-13 | 12 | 89 | 29 | 19 | 20 | 94 |
+| last180d | 2026-06-15 | 15 | 140 | 34 | 40 | 25 | 121 |
+| 360d | 2025-12-17 | 29 | 270 | 35 | 74 | 44 | 217 |
+| last720d | 2024-12-22 | 82 | 479 | 36 | 146 | 63 | 466 |
 
 ## Release 资产
 
@@ -101,6 +101,17 @@ x install lefthook
 | [lefthook_2.3.2_Windows_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Windows_x86_64.gz) | 5.8 MiB | `native/win/x64` |
 | [lefthook_checksums.txt](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_checksums.txt) | 2.8 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/lefthook) 上共有 **25** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**19** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.3.2` | ✅ latest |
+| Nix unstable | `2.2.4` | ⚠️ outdated |
+| Alpine edge | `2.2.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.3.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 lefthook 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `lefthook` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -110,4 +121,4 @@ lefthook 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T16:46:13Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:13:44Z._
