@@ -28,8 +28,8 @@
   srcname: lefthook
   binname: lefthook
   visiblename: lefthook
-  version: 2.3.1
-  origversion: 2.3.1-1
+  version: 2.3.2
+  origversion: 2.3.2-1
   status: newest
   summary: Git hooks manager
   maintainers:
@@ -41,8 +41,8 @@
   srcname: lefthook-bin
   binname: lefthook-bin
   visiblename: lefthook-bin
-  version: 2.3.1
-  origversion: 2.3.1-1
+  version: 2.3.2
+  origversion: 2.3.2-1
   status: newest
   summary: Git hooks manager
   maintainers:
@@ -53,9 +53,9 @@
   srcname: devel/lefthook
   binname: lefthook
   visiblename: devel/lefthook
-  version: 2.2.4
+  version: 2.3.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Fast and powerful Git hooks manager for any type of projects
   maintainers:
     - yuri@freebsd.org
@@ -64,7 +64,7 @@
 - repo: homebrew
   srcname: lefthook
   visiblename: lefthook
-  version: 2.3.1
+  version: 2.3.2
   origversion: null
   status: newest
   summary: Fast and powerful Git hooks manager for any type of projects
@@ -158,7 +158,7 @@
 - repo: nix_unstable
   srcname: lefthook
   visiblename: lefthook
-  version: 2.2.3
+  version: 2.2.4
   origversion: null
   status: outdated
   summary: Fast and powerful Git hooks manager for any type of projects
@@ -177,8 +177,8 @@
     - lefthook-fish-completion
     - lefthook-zsh-completion
   visiblename: lefthook
-  version: 2.2.4
-  origversion: 2.2.4-1.1
+  version: 2.3.1
+  origversion: 2.3.1-1.1
   status: outdated
   summary: Fast and powerful Git hooks manager
   licenses:
@@ -189,7 +189,7 @@
   subrepo: main
   binname: lefthook
   visiblename: lefthook
-  version: 2.3.1
+  version: 2.3.2
   origversion: null
   status: newest
   licenses:
