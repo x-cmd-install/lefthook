@@ -14,25 +14,25 @@ x install lefthook
 
 ## 代码洞察
 
-合计: **19,933** 行代码（覆盖前 5 种语言、共 **220** 个文件）。
+合计: **21,234** 行代码（覆盖前 5 种语言、共 **229** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 16,405 | 1,104 | 2,462 | 183 |
-| Json | 2,038 | 0 | 1 | 17 |
+| Go | 17,676 | 1,167 | 2,658 | 192 |
+| Json | 2,068 | 0 | 1 | 17 |
 | JavaScript | 798 | 17 | 23 | 8 |
 | Sh | 332 | 16 | 98 | 8 |
 | Python | 142 | 0 | 34 | 4 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.5 / 10**
+总评分: **7.3 / 10**
 
 评分最低的几项:
 
+- **Code-Review** (4/10) — Found 14/30 approved changesets -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Fuzzing** (0/10) — project is not fuzzed
-- **Branch-Protection** (0/10) — branch protection not enabled on development/release branches
 
 ## 源代码
 
@@ -42,64 +42,64 @@ x install lefthook
 
 ## 发布
 
-- **最新版本**: `v2.3.2` (2026-12-07)
-- **最近提交**: 2026-12-11
+- **最新版本**: `v2.3.3` (2026-12-14)
+- **最近提交**: 2026-12-14
 - **Release 含资产**: 31 个
 
 ## 流行度
 
-- **Star**: 9,105 · **Fork**: 348 · **开放 issue**: 564 · **贡献者**: 202
+- **Star**: 9,104 · **Fork**: 348 · **开放 issue**: 564 · **贡献者**: 202
 
 ## 累计统计
 
-- **发布数**: 233 · **已合并 PR**: 898 · **开放 PR**: 37 · **已关闭 issue**: 485 · **开放 issue**: 79 · **提交数**: 1333
+- **发布数**: 234 · **已合并 PR**: 903 · **开放 PR**: 37 · **已关闭 issue**: 485 · **开放 issue**: 79 · **提交数**: 1336
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 5 | 40 | 12 | 9 | 9 | 47 |
-| last60d | 2026-10-14 | 5 | 53 | 22 | 14 | 15 | 55 |
-| 90d | 2026-09-14 | 12 | 84 | 29 | 19 | 20 | 89 |
-| last180d | 2026-06-16 | 15 | 139 | 35 | 40 | 25 | 118 |
-| 360d | 2025-12-18 | 29 | 268 | 36 | 73 | 44 | 215 |
-| last720d | 2024-12-23 | 82 | 478 | 37 | 146 | 63 | 466 |
+| 30d | 2026-11-14 | 6 | 43 | 11 | 7 | 8 | 50 |
+| last60d | 2026-10-15 | 6 | 58 | 22 | 14 | 15 | 58 |
+| 90d | 2026-09-15 | 12 | 88 | 29 | 19 | 20 | 92 |
+| last180d | 2026-06-17 | 16 | 144 | 35 | 40 | 25 | 121 |
+| 360d | 2025-12-19 | 30 | 273 | 36 | 72 | 44 | 218 |
+| last720d | 2024-12-24 | 83 | 483 | 37 | 146 | 63 | 465 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [lefthook_2.3.2_amd64.apk](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_amd64.apk) | 5.5 MiB | `other` |
-| [lefthook_2.3.2_amd64.deb](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_amd64.deb) | 5.3 MiB | `runtime/deb/amd64` |
-| [lefthook_2.3.2_amd64.rpm](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_amd64.rpm) | 5.5 MiB | `other` |
-| [lefthook_2.3.2_arm64.apk](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_arm64.apk) | 4.9 MiB | `other` |
-| [lefthook_2.3.2_arm64.deb](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_arm64.deb) | 4.8 MiB | `runtime/deb/arm64` |
-| [lefthook_2.3.2_arm64.rpm](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_arm64.rpm) | 4.9 MiB | `other` |
-| [lefthook_2.3.2_Freebsd_arm64](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Freebsd_arm64) | 13.2 MiB | `other` |
-| [lefthook_2.3.2_Freebsd_arm64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Freebsd_arm64.gz) | 5.0 MiB | `other` |
-| [lefthook_2.3.2_Freebsd_x86_64](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Freebsd_x86_64) | 14.3 MiB | `other` |
-| [lefthook_2.3.2_Freebsd_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Freebsd_x86_64.gz) | 5.6 MiB | `other` |
-| [lefthook_2.3.2_Linux_aarch64](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Linux_aarch64) | 13.3 MiB | `native/linux/arm64` |
-| [lefthook_2.3.2_Linux_aarch64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Linux_aarch64.gz) | 5.1 MiB | `native/linux/arm64` |
-| [lefthook_2.3.2_Linux_arm64](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Linux_arm64) | 13.3 MiB | `native/linux/arm64` |
-| [lefthook_2.3.2_Linux_arm64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Linux_arm64.gz) | 5.1 MiB | `native/linux/arm64` |
-| [lefthook_2.3.2_Linux_x86_64](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Linux_x86_64) | 14.3 MiB | `native/linux/x64` |
-| [lefthook_2.3.2_Linux_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Linux_x86_64.gz) | 5.6 MiB | `native/linux/x64` |
-| [lefthook_2.3.2_MacOS_arm64](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_MacOS_arm64) | 13.6 MiB | `native/darwin/arm64` |
-| [lefthook_2.3.2_MacOS_arm64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_MacOS_arm64.gz) | 5.3 MiB | `native/darwin/arm64` |
-| [lefthook_2.3.2_MacOS_x86_64](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_MacOS_x86_64) | 14.6 MiB | `native/darwin/x64` |
-| [lefthook_2.3.2_MacOS_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_MacOS_x86_64.gz) | 5.7 MiB | `native/darwin/x64` |
-| [lefthook_2.3.2_Openbsd_arm64](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Openbsd_arm64) | 13.3 MiB | `other` |
-| [lefthook_2.3.2_Openbsd_arm64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Openbsd_arm64.gz) | 5.0 MiB | `other` |
-| [lefthook_2.3.2_Openbsd_x86_64](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Openbsd_x86_64) | 14.3 MiB | `other` |
-| [lefthook_2.3.2_Openbsd_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Openbsd_x86_64.gz) | 5.6 MiB | `other` |
-| [lefthook_2.3.2_Windows_arm64.exe](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Windows_arm64.exe) | 13.5 MiB | `native/win/arm64` |
-| [lefthook_2.3.2_Windows_arm64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Windows_arm64.gz) | 5.2 MiB | `native/win/arm64` |
-| [lefthook_2.3.2_Windows_i386.exe](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Windows_i386.exe) | 14.0 MiB | `native/win/x64` |
-| [lefthook_2.3.2_Windows_i386.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Windows_i386.gz) | 5.7 MiB | `native/win/x64` |
-| [lefthook_2.3.2_Windows_x86_64.exe](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Windows_x86_64.exe) | 14.8 MiB | `native/win/x64` |
-| [lefthook_2.3.2_Windows_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Windows_x86_64.gz) | 5.8 MiB | `native/win/x64` |
-| [lefthook_checksums.txt](https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_checksums.txt) | 2.8 KiB | `other` |
+| [lefthook_2.3.3_amd64.apk](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_amd64.apk) | 5.5 MiB | `other` |
+| [lefthook_2.3.3_amd64.deb](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_amd64.deb) | 5.3 MiB | `runtime/deb/amd64` |
+| [lefthook_2.3.3_amd64.rpm](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_amd64.rpm) | 5.5 MiB | `other` |
+| [lefthook_2.3.3_arm64.apk](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_arm64.apk) | 4.9 MiB | `other` |
+| [lefthook_2.3.3_arm64.deb](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_arm64.deb) | 4.8 MiB | `runtime/deb/arm64` |
+| [lefthook_2.3.3_arm64.rpm](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_arm64.rpm) | 4.9 MiB | `other` |
+| [lefthook_2.3.3_Freebsd_arm64](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Freebsd_arm64) | 13.3 MiB | `other` |
+| [lefthook_2.3.3_Freebsd_arm64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Freebsd_arm64.gz) | 5.1 MiB | `other` |
+| [lefthook_2.3.3_Freebsd_x86_64](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Freebsd_x86_64) | 14.3 MiB | `other` |
+| [lefthook_2.3.3_Freebsd_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Freebsd_x86_64.gz) | 5.6 MiB | `other` |
+| [lefthook_2.3.3_Linux_aarch64](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Linux_aarch64) | 13.3 MiB | `native/linux/arm64` |
+| [lefthook_2.3.3_Linux_aarch64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Linux_aarch64.gz) | 5.1 MiB | `native/linux/arm64` |
+| [lefthook_2.3.3_Linux_arm64](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Linux_arm64) | 13.3 MiB | `native/linux/arm64` |
+| [lefthook_2.3.3_Linux_arm64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Linux_arm64.gz) | 5.1 MiB | `native/linux/arm64` |
+| [lefthook_2.3.3_Linux_x86_64](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Linux_x86_64) | 14.4 MiB | `native/linux/x64` |
+| [lefthook_2.3.3_Linux_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Linux_x86_64.gz) | 5.7 MiB | `native/linux/x64` |
+| [lefthook_2.3.3_MacOS_arm64](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_MacOS_arm64) | 13.6 MiB | `native/darwin/arm64` |
+| [lefthook_2.3.3_MacOS_arm64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_MacOS_arm64.gz) | 5.3 MiB | `native/darwin/arm64` |
+| [lefthook_2.3.3_MacOS_x86_64](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_MacOS_x86_64) | 14.7 MiB | `native/darwin/x64` |
+| [lefthook_2.3.3_MacOS_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_MacOS_x86_64.gz) | 5.7 MiB | `native/darwin/x64` |
+| [lefthook_2.3.3_Openbsd_arm64](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Openbsd_arm64) | 13.3 MiB | `other` |
+| [lefthook_2.3.3_Openbsd_arm64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Openbsd_arm64.gz) | 5.1 MiB | `other` |
+| [lefthook_2.3.3_Openbsd_x86_64](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Openbsd_x86_64) | 14.3 MiB | `other` |
+| [lefthook_2.3.3_Openbsd_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Openbsd_x86_64.gz) | 5.6 MiB | `other` |
+| [lefthook_2.3.3_Windows_arm64.exe](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Windows_arm64.exe) | 13.5 MiB | `native/win/arm64` |
+| [lefthook_2.3.3_Windows_arm64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Windows_arm64.gz) | 5.2 MiB | `native/win/arm64` |
+| [lefthook_2.3.3_Windows_i386.exe](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Windows_i386.exe) | 14.0 MiB | `native/win/x64` |
+| [lefthook_2.3.3_Windows_i386.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Windows_i386.gz) | 5.7 MiB | `native/win/x64` |
+| [lefthook_2.3.3_Windows_x86_64.exe](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Windows_x86_64.exe) | 14.8 MiB | `native/win/x64` |
+| [lefthook_2.3.3_Windows_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Windows_x86_64.gz) | 5.8 MiB | `native/win/x64` |
+| [lefthook_checksums.txt](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_checksums.txt) | 2.8 KiB | `other` |
 
 ## 改进这些数据
 
@@ -110,4 +110,4 @@ lefthook 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:29:48Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T16:25:37Z._
