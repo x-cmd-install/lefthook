@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 234 · **Merged PRs**: 906 · **Open PRs**: 35 · **Closed issues**: 487 · **Open issues**: 77 · **Commits**: 1340
+- **Releases**: 234 · **Merged PRs**: 906 · **Open PRs**: 38 · **Closed issues**: 487 · **Open issues**: 77 · **Commits**: 1340
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 6 | 41 | 13 | 7 | 7 | 54 |
-| last60d | 2026-10-21 | 6 | 58 | 22 | 13 | 14 | 62 |
-| 90d | 2026-09-21 | 12 | 88 | 30 | 19 | 19 | 96 |
-| last180d | 2026-06-23 | 16 | 143 | 34 | 42 | 22 | 125 |
-| 360d | 2025-12-25 | 30 | 273 | 35 | 71 | 41 | 222 |
-| last720d | 2024-12-30 | 82 | 484 | 35 | 147 | 61 | 463 |
+| 30d | 2026-11-21 | 6 | 41 | 16 | 6 | 7 | 44 |
+| last60d | 2026-10-22 | 6 | 58 | 25 | 12 | 14 | 61 |
+| 90d | 2026-09-22 | 12 | 88 | 33 | 19 | 19 | 92 |
+| last180d | 2026-06-24 | 16 | 142 | 37 | 42 | 22 | 124 |
+| 360d | 2025-12-26 | 30 | 273 | 38 | 71 | 41 | 217 |
+| last720d | 2024-12-31 | 82 | 484 | 38 | 147 | 61 | 463 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for lefthook lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:52:12Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:33:49Z._
