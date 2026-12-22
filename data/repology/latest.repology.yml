@@ -1,3 +1,12 @@
+- repo: scoop
+  subrepo: main
+  binname: lefthook
+  visiblename: lefthook
+  version: 2.3.3
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: lefthook
@@ -28,8 +37,8 @@
   srcname: lefthook
   binname: lefthook
   visiblename: lefthook
-  version: 2.3.2
-  origversion: 2.3.2-1
+  version: 2.3.3
+  origversion: 2.3.3-1
   status: newest
   summary: Git hooks manager
   maintainers:
@@ -41,8 +50,8 @@
   srcname: lefthook-bin
   binname: lefthook-bin
   visiblename: lefthook-bin
-  version: 2.3.2
-  origversion: 2.3.2-1
+  version: 2.3.3
+  origversion: 2.3.3-1
   status: newest
   summary: Git hooks manager
   maintainers:
@@ -53,7 +62,7 @@
   srcname: devel/lefthook
   binname: lefthook
   visiblename: devel/lefthook
-  version: 2.3.2
+  version: 2.3.3
   origversion: null
   status: newest
   summary: Fast and powerful Git hooks manager for any type of projects
@@ -64,7 +73,7 @@
 - repo: homebrew
   srcname: lefthook
   visiblename: lefthook
-  version: 2.3.2
+  version: 2.3.3
   origversion: null
   status: newest
   summary: Fast and powerful Git hooks manager for any type of projects
@@ -79,9 +88,9 @@
   srcname: devel/lefthook
   binname: lefthook
   visiblename: lefthook
-  version: 2.2.4
+  version: 2.3.3
   origversion: null
-  status: outdated
+  status: newest
   summary: Fast and powerful Git hooks manager for any type of projects.
   maintainers:
     - herbygillot@github
@@ -158,9 +167,9 @@
 - repo: nix_unstable
   srcname: lefthook
   visiblename: lefthook
-  version: 2.2.4
+  version: 2.3.3
   origversion: null
-  status: outdated
+  status: newest
   summary: Fast and powerful Git hooks manager for any type of projects
   maintainers:
     - dark@nightconcept.net
@@ -177,23 +186,14 @@
     - lefthook-fish-completion
     - lefthook-zsh-completion
   visiblename: lefthook
-  version: 2.3.1
-  origversion: 2.3.1-1.1
+  version: 2.3.2
+  origversion: 2.3.2-1.1
   status: outdated
   summary: Fast and powerful Git hooks manager
   licenses:
     - Apache-2.0
   categories:
     - Unspecified
-- repo: scoop
-  subrepo: main
-  binname: lefthook
-  visiblename: lefthook
-  version: 2.3.2
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
 - repo: slackbuilds
   srcname: development/lefthook
   visiblename: development/lefthook
@@ -208,9 +208,9 @@
   srcname: lefthook
   binname: lefthook
   visiblename: lefthook
-  version: 2.2.4
-  origversion: 2.2.4-1.fcrawhide
-  status: outdated
+  version: 2.3.3
+  origversion: 2.3.3-1.fcrawhide
+  status: newest
   summary: Fast and powerful Git hooks manager for any type of projects
   maintainers:
     - cypress@fyralabs.com
@@ -222,9 +222,9 @@
   srcname: lefthook
   binname: lefthook
   visiblename: lefthook
-  version: 2.2.4
-  origversion: 2.2.4-1.fcrawhide
-  status: outdated
+  version: 2.3.3
+  origversion: 2.3.3-1.fcrawhide
+  status: newest
   summary: Fast and powerful Git hooks manager for any type of projects
   maintainers:
     - cypress@fyralabs.com
@@ -236,9 +236,9 @@
   srcname: lefthook
   binname: lefthook-bash-completion
   visiblename: lefthook-bash-completion
-  version: 2.2.4
-  origversion: 2.2.4-1.fcrawhide
-  status: outdated
+  version: 2.3.3
+  origversion: 2.3.3-1.fcrawhide
+  status: newest
   summary: Bash completion for lefthook
   maintainers:
     - cypress@fyralabs.com
@@ -250,9 +250,9 @@
   srcname: lefthook
   binname: lefthook-debuginfo
   visiblename: lefthook-debuginfo
-  version: 2.2.4
-  origversion: 2.2.4-1.fcrawhide
-  status: outdated
+  version: 2.3.3
+  origversion: 2.3.3-1.fcrawhide
+  status: newest
   summary: Debug information for package lefthook
   maintainers:
     - cypress@fyralabs.com
@@ -264,9 +264,9 @@
   srcname: lefthook
   binname: lefthook-debuginfo
   visiblename: lefthook-debuginfo
-  version: 2.2.4
-  origversion: 2.2.4-1.fcrawhide
-  status: outdated
+  version: 2.3.3
+  origversion: 2.3.3-1.fcrawhide
+  status: newest
   summary: Debug information for package lefthook
   maintainers:
     - cypress@fyralabs.com
@@ -278,9 +278,9 @@
   srcname: lefthook
   binname: lefthook-fish-completion
   visiblename: lefthook-fish-completion
-  version: 2.2.4
-  origversion: 2.2.4-1.fcrawhide
-  status: outdated
+  version: 2.3.3
+  origversion: 2.3.3-1.fcrawhide
+  status: newest
   summary: Fish completion for lefthook
   maintainers:
     - cypress@fyralabs.com
@@ -292,9 +292,9 @@
   srcname: lefthook
   binname: lefthook-zsh-completion
   visiblename: lefthook-zsh-completion
-  version: 2.2.4
-  origversion: 2.2.4-1.fcrawhide
-  status: outdated
+  version: 2.3.3
+  origversion: 2.3.3-1.fcrawhide
+  status: newest
   summary: Zsh completion for lefthook
   maintainers:
     - cypress@fyralabs.com
