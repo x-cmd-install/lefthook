@@ -14,11 +14,11 @@ x install lefthook
 
 ## Code insight
 
-Total: **21,650** lines of code across **231** files in the top 5 languages.
+Total: **21,757** lines of code across **232** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 18,092 | 1,292 | 2,705 | 194 |
+| Go | 18,199 | 1,292 | 2,719 | 195 |
 | Json | 2,068 | 0 | 1 | 17 |
 | JavaScript | 798 | 17 | 23 | 8 |
 | Sh | 332 | 16 | 98 | 8 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.3.3` (2026-12-14)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-22
 - **Assets in release**: 31
 
 ## Popularity
 
-- **Stars**: 9,116 · **Forks**: 346 · **Open issues**: 564 · **Contributors**: 202
+- **Stars**: 9,122 · **Forks**: 350 · **Open issues**: 567 · **Contributors**: 203
 
 ## Totals (cumulative)
 
-- **Releases**: 234 · **Merged PRs**: 909 · **Open PRs**: 35 · **Closed issues**: 487 · **Open issues**: 77 · **Commits**: 1340
+- **Releases**: 234 · **Merged PRs**: 910 · **Open PRs**: 39 · **Closed issues**: 487 · **Open issues**: 80 · **Commits**: 1341
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 6 | 44 | 13 | 6 | 7 | 44 |
-| last60d | 2026-10-23 | 6 | 60 | 22 | 12 | 13 | 61 |
-| 90d | 2026-09-23 | 12 | 91 | 30 | 19 | 19 | 92 |
-| last180d | 2026-06-25 | 16 | 145 | 34 | 42 | 22 | 124 |
-| 360d | 2025-12-27 | 29 | 276 | 35 | 71 | 41 | 217 |
-| last720d | 2025-01-01 | 82 | 487 | 35 | 147 | 61 | 463 |
+| 30d | 2026-11-23 | 6 | 44 | 17 | 6 | 10 | 45 |
+| last60d | 2026-10-24 | 6 | 61 | 26 | 10 | 13 | 62 |
+| 90d | 2026-09-24 | 12 | 92 | 34 | 19 | 22 | 93 |
+| last180d | 2026-06-26 | 16 | 146 | 38 | 41 | 25 | 125 |
+| 360d | 2025-12-28 | 29 | 275 | 39 | 71 | 44 | 218 |
+| last720d | 2025-01-02 | 82 | 488 | 39 | 147 | 64 | 464 |
 
 ## Release assets
 
@@ -103,14 +103,14 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **25** distros on [repology.org](https://repology.org/project/lefthook). **14** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
+Reported by **25** distros on [repology.org](https://repology.org/project/lefthook). **15** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `2.3.3` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
 | Nix unstable | `2.3.3` | ✅ latest |
 | Alpine edge | `2.2.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.3.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.3.3` | ✅ latest |
 
 ## Improve this data
 
@@ -121,4 +121,4 @@ Install metadata for lefthook lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:13:56Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:39:47Z._
