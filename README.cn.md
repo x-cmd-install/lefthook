@@ -52,18 +52,18 @@ x install lefthook
 
 ## 累计统计
 
-- **发布数**: 234 · **已合并 PR**: 910 · **开放 PR**: 39 · **已关闭 issue**: 487 · **开放 issue**: 80 · **提交数**: 1341
+- **发布数**: 234 · **已合并 PR**: 910 · **开放 PR**: 40 · **已关闭 issue**: 487 · **开放 issue**: 80 · **提交数**: 1341
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 6 | 44 | 17 | 6 | 10 | 45 |
-| last60d | 2026-10-24 | 6 | 61 | 26 | 10 | 13 | 62 |
-| 90d | 2026-09-24 | 12 | 92 | 34 | 19 | 22 | 93 |
-| last180d | 2026-06-26 | 16 | 146 | 38 | 41 | 25 | 125 |
-| 360d | 2025-12-28 | 29 | 275 | 39 | 71 | 44 | 218 |
-| last720d | 2025-01-02 | 82 | 488 | 39 | 147 | 64 | 464 |
+| 30d | 2026-11-24 | 6 | 43 | 18 | 6 | 10 | 45 |
+| last60d | 2026-10-25 | 6 | 61 | 27 | 10 | 13 | 62 |
+| 90d | 2026-09-25 | 12 | 92 | 35 | 19 | 22 | 93 |
+| last180d | 2026-06-27 | 16 | 146 | 39 | 41 | 25 | 125 |
+| 360d | 2025-12-29 | 29 | 273 | 40 | 71 | 44 | 218 |
+| last720d | 2025-01-03 | 82 | 488 | 40 | 147 | 64 | 464 |
 
 ## Release 资产
 
@@ -101,17 +101,6 @@ x install lefthook
 | [lefthook_2.3.3_Windows_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Windows_x86_64.gz) | 5.8 MiB | `native/win/x64` |
 | [lefthook_checksums.txt](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_checksums.txt) | 2.8 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/lefthook) 上共有 **25** 个发行版报告此项目。**15** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `2.3.3` | ✅ latest |
-| Alpine edge | `2.2.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.3.3` | ✅ latest |
-
 ## 改进这些数据
 
 lefthook 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `lefthook` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -121,4 +110,4 @@ lefthook 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:39:49Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T07:04:51Z._
