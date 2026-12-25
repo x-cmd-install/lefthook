@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,122 · **Forks**: 350 · **Open issues**: 567 · **Contributors**: 203
+- **Stars**: 9,125 · **Forks**: 353 · **Open issues**: 567 · **Contributors**: 203
 
 ## Totals (cumulative)
 
-- **Releases**: 234 · **Merged PRs**: 910 · **Open PRs**: 40 · **Closed issues**: 487 · **Open issues**: 80 · **Commits**: 1341
+- **Releases**: 234 · **Merged PRs**: 910 · **Open PRs**: 42 · **Closed issues**: 487 · **Open issues**: 80 · **Commits**: 1341
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 6 | 43 | 18 | 6 | 10 | 45 |
-| last60d | 2026-10-25 | 6 | 61 | 27 | 10 | 13 | 62 |
-| 90d | 2026-09-25 | 12 | 92 | 35 | 19 | 22 | 93 |
-| last180d | 2026-06-27 | 16 | 146 | 39 | 41 | 25 | 125 |
-| 360d | 2025-12-29 | 29 | 273 | 40 | 71 | 44 | 218 |
-| last720d | 2025-01-03 | 82 | 488 | 40 | 147 | 64 | 464 |
+| 30d | 2026-11-25 | 5 | 40 | 19 | 4 | 9 | 45 |
+| last60d | 2026-10-26 | 6 | 57 | 28 | 10 | 12 | 62 |
+| 90d | 2026-09-26 | 12 | 92 | 37 | 19 | 22 | 93 |
+| last180d | 2026-06-28 | 16 | 146 | 41 | 41 | 25 | 125 |
+| 360d | 2025-12-30 | 29 | 273 | 42 | 71 | 44 | 218 |
+| last720d | 2025-01-04 | 82 | 488 | 42 | 147 | 64 | 464 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for lefthook lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:04:48Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:12:12Z._
