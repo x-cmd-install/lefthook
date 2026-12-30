@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,140 · **Forks**: 355 · **Open issues**: 567 · **Contributors**: 203
+- **Stars**: 9,144 · **Forks**: 356 · **Open issues**: 568 · **Contributors**: 203
 
 ## Totals (cumulative)
 
-- **Releases**: 234 · **Merged PRs**: 910 · **Open PRs**: 50 · **Closed issues**: 487 · **Open issues**: 80 · **Commits**: 1341
+- **Releases**: 234 · **Merged PRs**: 910 · **Open PRs**: 51 · **Closed issues**: 487 · **Open issues**: 81 · **Commits**: 1341
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 4 | 34 | 23 | 2 | 4 | 35 |
-| last60d | 2026-10-30 | 6 | 56 | 35 | 9 | 12 | 62 |
-| 90d | 2026-09-30 | 11 | 86 | 45 | 18 | 21 | 80 |
-| last180d | 2026-07-02 | 16 | 144 | 49 | 41 | 25 | 125 |
-| 360d | 2026-01-03 | 29 | 273 | 50 | 70 | 43 | 218 |
-| last720d | 2025-01-08 | 82 | 487 | 50 | 145 | 64 | 464 |
+| 30d | 2026-11-30 | 4 | 31 | 24 | 2 | 5 | 35 |
+| last60d | 2026-10-31 | 6 | 56 | 36 | 9 | 13 | 62 |
+| 90d | 2026-10-01 | 11 | 84 | 46 | 18 | 22 | 80 |
+| last180d | 2026-07-03 | 16 | 144 | 50 | 41 | 26 | 125 |
+| 360d | 2026-01-04 | 29 | 273 | 51 | 70 | 44 | 218 |
+| last720d | 2025-01-09 | 82 | 484 | 51 | 145 | 65 | 464 |
 
 ## Release assets
 
@@ -101,6 +101,17 @@ Lowest-scoring checks:
 | [lefthook_2.3.3_Windows_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Windows_x86_64.gz) | 5.8 MiB | `native/win/x64` |
 | [lefthook_checksums.txt](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_checksums.txt) | 2.8 KiB | `other` |
 
+## Distribution status
+
+Reported by **27** distros on [repology.org](https://repology.org/project/lefthook). **17** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.3.3` | ✅ latest |
+| Nix unstable | `2.3.3` | ✅ latest |
+| Alpine edge | `2.2.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.3.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for lefthook lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lefthook` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -110,4 +121,4 @@ Install metadata for lefthook lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:46:20Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:25:51Z._
