@@ -48,22 +48,22 @@ x install lefthook
 
 ## 流行度
 
-- **Star**: 9,144 · **Fork**: 356 · **开放 issue**: 568 · **贡献者**: 203
+- **Star**: 9,149 · **Fork**: 358 · **开放 issue**: 568 · **贡献者**: 203
 
 ## 累计统计
 
-- **发布数**: 234 · **已合并 PR**: 910 · **开放 PR**: 51 · **已关闭 issue**: 487 · **开放 issue**: 81 · **提交数**: 1341
+- **发布数**: 234 · **已合并 PR**: 910 · **开放 PR**: 53 · **已关闭 issue**: 487 · **开放 issue**: 81 · **提交数**: 1341
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 4 | 31 | 24 | 2 | 5 | 35 |
-| last60d | 2026-10-31 | 6 | 56 | 36 | 9 | 13 | 62 |
-| 90d | 2026-10-01 | 11 | 84 | 46 | 18 | 22 | 80 |
-| last180d | 2026-07-03 | 16 | 144 | 50 | 41 | 26 | 125 |
-| 360d | 2026-01-04 | 29 | 273 | 51 | 70 | 44 | 218 |
-| last720d | 2025-01-09 | 82 | 484 | 51 | 145 | 65 | 464 |
+| 30d | 2026-12-01 | 4 | 30 | 24 | 1 | 4 | 35 |
+| last60d | 2026-11-01 | 6 | 56 | 38 | 9 | 13 | 62 |
+| 90d | 2026-10-02 | 10 | 84 | 48 | 18 | 22 | 80 |
+| last180d | 2026-07-04 | 16 | 144 | 52 | 41 | 26 | 125 |
+| 360d | 2026-01-05 | 29 | 273 | 53 | 70 | 44 | 218 |
+| last720d | 2025-01-10 | 82 | 482 | 53 | 144 | 65 | 462 |
 
 ## Release 资产
 
@@ -101,17 +101,6 @@ x install lefthook
 | [lefthook_2.3.3_Windows_x86_64.gz](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Windows_x86_64.gz) | 5.8 MiB | `native/win/x64` |
 | [lefthook_checksums.txt](https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_checksums.txt) | 2.8 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/lefthook) 上共有 **27** 个发行版报告此项目。**17** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.3.3` | ✅ latest |
-| Nix unstable | `2.3.3` | ✅ latest |
-| Alpine edge | `2.2.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.3.3` | ✅ latest |
-
 ## 改进这些数据
 
 lefthook 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `lefthook` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -121,4 +110,4 @@ lefthook 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:25:51Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:42:40Z._
